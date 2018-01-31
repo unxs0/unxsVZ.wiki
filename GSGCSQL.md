@@ -132,6 +132,28 @@ These networks are where the Google Apps Scripts connect to the SQL database fro
 
 You can use Google Sheets custom functions to interact with the SQL database. This involves extensive knowledge of Google Apps Scripts and Google Sheets programming.
 
+### Command Line Setup of MySQL
+ 
+Connect as root user using the instance password, create a database and then a user with access. For example:
+
+```
+[root@unxs hydrocarbon]# mysql -h 35.188.90.148 -u root -p
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 346
+Server version: 5.7.14-google-log (Google)
+
+Copyright (c) 2000, 2013, Oracle and/or its affiliates. All rights reserved.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> create database futures;
+mysql> grant all on futures.* to futures identified by 'somepassword';
+```
+
 ### Initial Import of CSV data
 
  1. Convert CSV data to SQL using an online service like http://www.convertcsv.com/csv-to-sql.htm.
