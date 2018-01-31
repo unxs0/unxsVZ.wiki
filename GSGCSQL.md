@@ -112,6 +112,21 @@ function readFromTable() {
 
 ```
 
+These networks are where the Google Apps Scripts connect to the SQL database from:
+
+```
+64.18.0.0/20
+64.233.160.0/19
+66.102.0.0/20
+66.249.80.0/20
+72.14.192.0/18
+74.125.0.0/16
+173.194.0.0/16
+207.126.144.0/20
+209.85.128.0/17
+216.239.32.0/19
+```
+
 ### Additional Improvements
 
 You can use Google Sheets custom functions to interact with the SQL database. This involves extensive knowledge of Google Apps Scripts and Google Sheets programming.
