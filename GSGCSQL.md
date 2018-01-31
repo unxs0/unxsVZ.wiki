@@ -88,6 +88,7 @@ function writeManyRecords() {
 function readFromTable() {
   var conn = Jdbc.getConnection(dbUrl, user, userPwd);
 
+  var sheet = SpreadsheetApp.getActiveSheet();
   var start = new Date();
   var stmt = conn.createStatement();
   stmt.setMaxRows(1000);
