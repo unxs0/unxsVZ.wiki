@@ -114,7 +114,7 @@ function readFromTable() {
 
 ### Additional Improvements
 
-
+You can use Google Sheets custom functions to interact with the SQL database. This involves extensive knowledge of Google Apps Scripts and Google Sheets programming.
 
 ### Initial Import of CSV data
 
