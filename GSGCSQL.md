@@ -134,6 +134,8 @@ These networks are where the Google Apps Scripts connect to the SQL database fro
 
 You can use Google Sheets custom functions to interact with the SQL database. This involves extensive knowledge of Google Apps Scripts and Google Sheets programming.
 
+Here is an article that provides some insight and a very simple example: http://www.mousewhisperer.co.uk/drivebunny/talking-to-the-server-from-apps-scripts-html-service/
+
 ### Command Line Setup of MySQL
  
 Connect as root user using the instance password, create a database and then a user with access. For example:
