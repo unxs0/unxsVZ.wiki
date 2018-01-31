@@ -11,7 +11,9 @@ Not as easy at it sounds.
  1. From the sheet Tools, Script Editor, create a script with diverse functions.
  1. After granting access to your sheets. Run one or more functions in the script. Check logs and your sheet.
 
-### Basic Google Script
+### Basic Example Google Script
+
+Needs to be edited for your specific use.
 
 ```
 // Replace the variables in this block with real values.
@@ -158,6 +160,10 @@ mysql> grant all on futures.* to futures identified by 'somepassword';
 
  1. Convert CSV data to SQL using an online service like http://www.convertcsv.com/csv-to-sql.htm.
  1. From a Linux server command line that is on a network that can access the SQL instance run the SQL created above.
+
+```
+[root@unxs2 hydrocarbon]# mysql -h 35.188.90.148 -u root -p futures < data.sql
+```
 
 ### Resources
 
