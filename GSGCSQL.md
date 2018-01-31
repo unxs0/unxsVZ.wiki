@@ -5,7 +5,7 @@ Not as easy at it sounds.
 ### Big Picture
 
  1. Create a Google Cloud SQL Instance
- 1. Make sure that Google Sheet network addresses can access.
+ 1. Make sure that Google Apps Scripts network addresses can access the new SQL instance.
  1. Make sure that your Linux command line server IP can access the new SQL instance.
  1. Create a Google Sheet.
  1. From the sheet Tools, Script Editor, create a script with diverse functions.
@@ -112,6 +112,10 @@ function readFromTable() {
 
 ```
 
+### Additional Improvements
+
+
+
 ### Initial Import of CSV data
 
  1. Convert CSV data to SQL using an online service like http://www.convertcsv.com/csv-to-sql.htm.
@@ -120,4 +124,4 @@ function readFromTable() {
 ### Resources
 
  1. JDBC service (Java Database Connectivity technology). In Apps Script, the JDBC service supports Google Cloud SQL. https://developers.google.com/apps-script/guides/jdbc
- 1. More on scripting for Google Sheets. https://developers.google.com/apps-script/guides/sheets
+ 1. More on scripting for Google Sheets. https://developers.google.com/apps-script/guides/sheets and https://developers.google.com/apps-script/guides/sheets/functions
